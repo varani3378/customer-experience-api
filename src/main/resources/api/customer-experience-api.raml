@@ -1,0 +1,61 @@
+#%RAML 1.0
+title: customer-experience-api
+version: v1
+protocols:
+  - HTTP
+  - HTTPS
+mediaType: 
+- application/json
+description:   The business wants a REST API that allows external applications to create customer records in CRM.
+baseUri: /api/v1   
+uses:
+  common: /library/library.raml
+/customers: 
+  post:
+    is: common.error-response
+    description: create customer records in CRM
+    body:
+      application/json:
+        type: common.request-data-type
+        example: !include /examples/customer-onboarding-request.json
+    responses:
+      200:
+        body:
+          application/json:
+            example: !include /examples/customer-onboarding-response.json
+
+securedBy: common.x-custom  
+
+/accounts:
+  get:
+    is: [common.header-response,common.error-response]
+     
+    responses:
+      200:
+       body:
+        application/json:
+          example: !include /examples/account-request.json
+  /{accountid}:
+    get:
+      is: common.error-response
+      responses:
+        200:
+          body:
+            example: !include /examples/account-request.json
+               
+
+
+
+ 
+   
+
+
+    
+
+       
+              
+                                                           
+            
+      
+        
+          

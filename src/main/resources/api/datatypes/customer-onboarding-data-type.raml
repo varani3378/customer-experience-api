@@ -1,0 +1,31 @@
+#%RAML 1.0 DataType
+
+type: object
+displayName: Customer Request
+
+properties:
+  customerId:
+    type: string
+    required: true
+    example: C1001
+
+  firstName:
+    type: string
+    required: true
+    example: John
+
+  lastName:
+    type: string
+    required: true
+    example: Smith
+
+  email:
+    type: string
+    required: true
+    example: john.smith@test.com
+
+  phone:
+    type: string
+    required: true
+    pattern: ^[0-9]{10}$
+    example: "9876543210"

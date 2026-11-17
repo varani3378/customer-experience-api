@@ -1,0 +1,39 @@
+#%RAML 1.0 SecurityScheme
+
+description: Username and Password Authentication
+
+type: x-custom
+
+describedBy:
+
+  headers:
+
+    username:
+      type: string
+      required: true
+      example: admin
+
+    password:
+      type: string
+      required: true
+      example: Admin@123
+
+  responses:
+
+    401:
+      body:
+        application/json:
+          example:
+            {
+              "status": "ERROR",
+              "message": "Unauthorized User"
+            }
+
+    403:
+      body:
+        application/json:
+          example:
+            {
+              "status": "ERROR",
+              "message": "Invalid Credentials"
+            }

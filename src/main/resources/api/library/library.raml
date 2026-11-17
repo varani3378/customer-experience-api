@@ -1,0 +1,13 @@
+#%RAML 1.0 Library
+
+usage: Common library containing reusable traits, types, and security schemes.
+
+traits:
+  header-response: !include /traits/header-trait.raml
+  error-response: !include /exchange_modules/3a45cefc-aeaa-4488-83ca-3947c2995c99/common-error-responses/1.0.0/common-error-responses.raml
+
+types:
+  request-data-type: !include /datatypes/customer-onboarding-data-type.raml
+
+securitySchemes:
+  x-custom: !include /security-schema/securityScheme.raml

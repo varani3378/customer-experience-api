@@ -1,0 +1,42 @@
+#%RAML 1.0 Trait
+
+responses:
+  
+  400:
+        body:
+          application/json:
+            example:
+              {
+  "status": "Error",
+  "message": "400-Bad Request"
+}     
+  404: 
+        body:
+          application/json:
+               example:
+                 {
+  "status": "Error",
+  "message": "404-Not Found"
+}
+  405:
+        body:
+          application/json:
+            example:
+              {
+  "status": "Error",
+  "message": "405-Method Not allowed"
+}
+  500:
+         body:
+           application/json:
+             example:
+               {
+  "status": "Error",
+  "message": "500-Internal server error"
+}
+
+   
+
+         
+  
+              

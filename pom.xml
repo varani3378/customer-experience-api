@@ -59,6 +59,12 @@
 			<version>1.11.3</version>
 			<classifier>mule-plugin</classifier>
 		</dependency>
+		<dependency>
+			<groupId>3a45cefc-aeaa-4488-83ca-3947c2995c99</groupId>
+			<artifactId>mule-plugin-customer-experience-api</artifactId>
+			<version>1.0.0</version>
+			<classifier>mule-plugin</classifier>
+		</dependency>
 	</dependencies>
 
 	<repositories>
